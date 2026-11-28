@@ -282,6 +282,18 @@ html:not(.js) .more-btn{display:none}
 .foot nav{display:flex;gap:20px;flex-wrap:wrap}
 .foot a:hover{color:var(--acc-deep)}
 
+
+/* wide project card (ErgoFlow) */
+.card.wide{grid-column:1 / -1}
+.wide-grid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:28px 40px;align-items:start}
+.wide-text,.wide-side{display:flex;flex-direction:column;gap:14px;min-width:0}
+.card.wide h3{font-size:clamp(28px,3.2vw,44px);line-height:.98}
+.kpis.k4 > div:first-child{grid-column:auto}
+.card.wide .kpis > div:first-child{grid-column:auto}
+.card.wide .kpis > div:nth-child(2),.card.wide .kpis > div:nth-child(4){border-inline-start:1px solid var(--rule);padding-inline-start:16px}
+.card.wide .kpis > div:nth-child(3){border-inline-start:0;padding-inline-start:0}
+.ev-ergo .ev-pipe span.on{background:var(--acc);border-color:var(--acc);color:#fff}
+@media (max-width:860px){.wide-grid{grid-template-columns:1fr}}
 /* reveal: hidden only while JS + GSAP run */
 .js .rv{opacity:0}
 
@@ -571,6 +583,37 @@ html:not(.js) .more-btn{display:none}
 <!-- Project grid -->
 <div class="grid2">
 
+<article class="card wide rv" id="ergoflow">
+<div class="wide-grid">
+<div class="wide-text">
+<div class="chips"><span class="pill fill">Freelance · Technical consulting</span><span class="pill out">AI / Computer Vision · Saudi Arabia</span></div>
+<h3>ErgoFlow: AI-Powered Ergonomic Risk Assessment</h3>
+<p>Technical consultant to a university Industrial Engineering capstone team building a system that scores ergonomic risk for manual workers in a glass manufacturing plant from ordinary phone video. I audited their prototype, designed the methodology end to end, built and tested a reference implementation, and wrote the implementation and review guides.</p>
+<span class="tag hot">What the audit found</span>
+<ul class="b">
+<li><strong>Fake data:</strong> the prototype generated a sine wave whenever video processing failed, so its results did not reflect real workers.</li>
+<li><strong>Circular labels:</strong> the ML model was trained on labels derived from its own inputs, so its ~100% accuracy was meaningless.</li>
+<li><strong>Wrong geometry:</strong> trunk angle from shoulder–hip–knee flagged a correct straight-back squat as a risky bend.</li>
+<li><strong>Unusable footage:</strong> 54 factory videos, 9.2 minutes in total, handheld and portrait, with no complete work cycles.</li>
+</ul>
+</div>
+<div class="wide-side">
+<div class="ev ev-ergo" role="img" aria-label="Pipeline I designed: phone video, MediaPipe 3D pose, joint angles, REBA scoring, Random Forest correction, MILP task rotation, Simio simulation, Streamlit dashboard.">
+<div class="ev-pipe" aria-hidden="true"><span>Phone video</span><i></i><span>MediaPipe 3D pose</span><i></i><span>Joint angles</span><i></i><span>REBA scoring</span><i></i><span>Random Forest</span><i></i><span>MILP task rotation</span><i></i><span>Simio simulation</span><i></i><span>Streamlit dashboard</span></div>
+</div>
+<div class="kpis">
+<div><span class="n">119</span><span class="l">page implementation guide (Arabic)</span></div>
+<div><span class="n">11</span><span class="l">unit tests, passing on 2 Python versions</span></div>
+<div><span class="n">32</span><span class="l">code blocks run end to end on real plant footage</span></div>
+<div><span class="n">~96%</span><span class="l">of frames with one body side clearly visible</span></div>
+</div>
+<div class="chips"><span class="chip">MediaPipe</span><span class="chip">OpenCV</span><span class="chip">scikit-learn</span><span class="chip">PuLP (MILP)</span><span class="chip">Simio</span><span class="chip">Streamlit</span><span class="chip">pytest</span><span class="chip">REBA</span></div>
+<span class="meta">Client and site kept confidential.</span>
+</div>
+</div>
+</article>
+
+
 <article class="card rv">
 <span class="tag">Graduation project · team of 3</span>
 <h3>Medical Diagnostics AI Platform</h3>
@@ -847,7 +890,7 @@ html:not(.js) .more-btn{display:none}
     // EagleVision states
     var states = gsap.utils.toArray('.ev-states span');
     if (states.length) {
-      var evTl = gsap.timeline({ repeat: -1, scrollTrigger: { trigger: '.ev', start: 'top 90%', toggleActions: 'play pause resume pause' } });
+      var evTl = gsap.timeline({ repeat: -1, scrollTrigger: { trigger: states[0].closest('.ev'), start: 'top 90%', toggleActions: 'play pause resume pause' } });
       states.forEach(function(s){
         evTl.call(function(){ states.forEach(function(x){ x.classList.toggle('on', x === s); }); })
             .fromTo(s, { scale: .94 }, { scale: 1, duration: .35, ease: 'back.out(2)' })
@@ -855,6 +898,16 @@ html:not(.js) .more-btn{display:none}
       });
     }
 
+
+    // ErgoFlow: light up each pipeline stage in turn
+    var ergo = gsap.utils.toArray('.ev-ergo .ev-pipe span');
+    if (ergo.length) {
+      var egTl = gsap.timeline({ repeat: -1, repeatDelay: .8, scrollTrigger: { trigger: '.ev-ergo', start: 'top 90%', toggleActions: 'play pause resume pause' } });
+      ergo.forEach(function(sp){
+        egTl.call(function(){ ergo.forEach(function(x){ x.classList.toggle('on', x === sp); }); }).to({}, { duration: .55 });
+      });
+      egTl.call(function(){ ergo.forEach(function(x){ x.classList.remove('on'); }); });
+    }
     // Swiss offset-shadow hover on cards
     document.querySelectorAll('.grid2 > .card, .job-card, .cred .card').forEach(function(c){
       c.addEventListener('pointerenter', function(){ gsap.to(c, { x: RTL ? 4 : -4, y: -4, boxShadow: (RTL ? '-8px' : '8px') + ' 8px 0 0 #16130f', duration: .25, ease: EASE, overwrite: 'auto' }); });

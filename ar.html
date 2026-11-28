@@ -281,13 +281,14 @@ ul.b strong{color:var(--ink);font-weight:600}
 .links a.nl.active::after{width:100%}
 
 /* tabs (Jiwar work) */
-.tablist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
-.tab{position:relative;display:flex;align-items:center;gap:12px;text-align:start;font:inherit;color:var(--body);cursor:pointer;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);overflow:hidden;transition:border-color .3s,background .3s,transform .3s var(--ease),box-shadow .3s}
+.tablist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:14px}
+#platform{scroll-margin-top:90px}
+.tab{position:relative;display:flex;align-items:center;gap:10px;text-align:start;font:inherit;color:var(--body);cursor:pointer;padding:12px 12px;border-radius:18px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);overflow:hidden;transition:border-color .3s,background .3s,transform .3s var(--ease),box-shadow .3s}
 .tab:hover{transform:translateY(-2px);border-color:var(--line-strong)}
-.tab .icon{width:40px;height:40px;flex:0 0 40px;border-radius:12px;background:var(--soft);color:var(--a1);box-shadow:none;margin:0}
+.tab .icon{width:34px;height:34px;flex:0 0 34px;border-radius:12px;background:var(--soft);color:var(--a1);box-shadow:none;margin:0}
 .tab .icon svg{width:20px;height:20px}
 .tab .tl{display:flex;flex-direction:column;min-width:0}
-.tab b{font-family:var(--display);font-size:16px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tab b{font-family:var(--display);font-size:14.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tab small{font:500 11.5px var(--mono);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tab[aria-selected="true"]{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--a1),var(--a2)) border-box;border:1px solid transparent;box-shadow:0 16px 34px -22px var(--a2)}
 .tab[aria-selected="true"] .icon{background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff}
@@ -360,7 +361,7 @@ html:not(.js) .more-btn{display:none}
 
 /* responsive */
 @media (max-width:1000px){
-  .tablist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tablist{grid-template-columns:repeat(3,minmax(0,1fr))}
   .grid4,.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .trio{grid-template-columns:1fr}
   .flow{grid-template-columns:1fr;row-gap:0}
@@ -454,7 +455,7 @@ html[lang="ar"] .stat .n.txt{line-height:1.3}
 <span class="hi rv d1">أهلاً، أنا</span>
 <h1 class="rv d1"><span class="grad">عمرو القاضي</span></h1>
 <p class="role rv d2">مهندس ذكاء اصطناعي · <span class="hl">أنظمة الوكلاء المتعددين</span>، <span class="hl">الذكاء الاصطناعي الصوتي بالعربي</span>، <span class="hl">RAG</span> و<span class="hl">الرؤية الحاسوبية</span></p>
-<p class="lede rv d3">أبني أنظمة ذكاء اصطناعي آمنة للتشغيل الفعلي: أنظمة وكلاء متعددين، وذكاء اصطناعي صوتي بالعربي، و RAG، ورؤية حاسوبية، كخدمات آمنة متعددة العملاء (multi-tenant). حالياً أبني طبقة الذكاء الاصطناعي لمنتجات Jiwar Global Systems، منها 3 منتجات تعمل فعلياً.</p>
+<p class="lede rv d3">أبني أنظمة ذكاء اصطناعي آمنة للتشغيل الفعلي: أنظمة وكلاء متعددين، وذكاء اصطناعي صوتي بالعربي، و RAG، ورؤية حاسوبية، كخدمات آمنة متعددة العملاء (multi-tenant). حالياً أبني طبقة الذكاء الاصطناعي لمنتجات Jiwar Global Systems، منها 4 منتجات تعمل فعلياً.</p>
 <div class="ctas rv d4">
 <a class="btn" href="mailto:amrragab0434@gmail.com">راسلني <span class="arrow-r">→</span></a>
 <a class="btn ghost" href="Amr_Al_Qadi_AI_Engineer_CV.pdf" download="Amr_Al_Qadi_AI_Engineer_CV.pdf">تحميل السيرة الذاتية ↓</a>
@@ -479,7 +480,7 @@ html[lang="ar"] .stat .n.txt{line-height:1.3}
 </div>
 
 <div class="stats">
-<div class="stat rv"><span class="n"><span class="count" data-to="3">3</span></span><span class="l">منتجات ذكاء اصطناعي تعمل فعلياً</span></div>
+<div class="stat rv"><span class="n"><span class="count" data-to="4">4</span></span><span class="l">منتجات ذكاء اصطناعي تعمل فعلياً</span></div>
 <div class="stat rv d1"><span class="n"><span class="count" data-to="99">99</span>%</span><span class="l">تغطية اختبارات، مفروضة في CI</span></div>
 <div class="stat rv d2"><span class="n">0 تسريب</span><span class="l">في 76 اختبار أمان على نظام RAG</span></div>
 <div class="stat rv d3"><span class="n txt gtext">3 أسابيع متتالية</span><span class="l">المركز الأول، تحدي 30 يوماً في الذكاء الاصطناعي والتحليلات</span></div>
@@ -500,7 +501,7 @@ html[lang="ar"] .stat .n.txt{line-height:1.3}
 <div class="job-head rv">
 <div>
 <h3>مهندس ذكاء اصطناعي، Jiwar Global Systems</h3>
-<p>مسؤول عن طبقة الذكاء الاصطناعي في ثلاثة منتجات، من التصميم المعماري إلى الحمايات والتقييمات والاختبارات.</p>
+<p>مسؤول عن طبقة الذكاء الاصطناعي في أربعة منتجات تعمل فعلياً، من التصميم المعماري إلى الحمايات والتقييمات والاختبارات.</p>
 </div>
 <span class="meta">أبريل 2026 – حتى الآن · الشيخ زايد، مصر</span>
 </div>
@@ -508,6 +509,7 @@ html[lang="ar"] .stat .n.txt{line-height:1.3}
 <div class="tabs rv" id="jiwar-tabs">
 <div class="tablist" role="tablist" aria-label="أعمال جوار">
 <button class="tab" role="tab" id="t-hub" aria-controls="p-hub" aria-selected="true" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span class="tl"><b>JIWAR HUB</b><small>المدارس</small></span><i class="prog" aria-hidden="true"></i></button>
+<button class="tab" role="tab" id="t-mkt" aria-controls="p-mkt" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 9a3 3 0 0 1 0 6"/><path d="M19 6a7 7 0 0 1 0 12"/></svg></span><span class="tl"><b>JIWAR Marketing</b><small>وكالات التسويق</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-com" aria-controls="p-com" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span><span class="tl"><b>JIWAR Community</b><small>الكمبوندات السكنية</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-spo" aria-controls="p-spo" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg></span><span class="tl"><b>JIWAR SPORT</b><small>الجيمات · رؤية للسلامة</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-aut" aria-controls="p-aut" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h4a4 4 0 0 1 4 4v5"/><path d="M6 9v9h9"/></svg></span><span class="tl"><b>أتمتة بالذكاء الاصطناعي</b><small>n8n مستضاف ذاتياً</small></span><i class="prog" aria-hidden="true"></i></button>
@@ -523,6 +525,19 @@ html[lang="ar"] .stat .n.txt{line-height:1.3}
 <li><strong>Text-to-SQL:</strong> وصول حسب الصلاحيات لبيانات المدرسة الحية عبر JWT، مع محرك مخاطر للكافيتريا تُفرض فيه تنبيهات الحساسية داخل الكود.</li>
 </ul></div>
 <div class="kpis"><div><span class="n">757</span><span class="l">اختبار</span></div><div><span class="n">99%</span><span class="l">تغطية</span></div><div><span class="n">38</span><span class="l">أداة</span></div></div>
+</div>
+</div>
+
+<div class="tabpanel" role="tabpanel" id="p-mkt" aria-labelledby="t-mkt" tabindex="0">
+<div class="panel-grid">
+<div class="panel-text"><span class="tag">وكالات التسويق</span><h3>JIWAR Marketing</h3>
+<ul class="b">
+<li><strong>منصة من 30 وكيلاً:</strong> تستخدمها وكالة تسويق لعملاء في أكثر من 10 قطاعات.</li>
+<li><strong>وكلاء خدمة العملاء:</strong> يردّون على العملاء في WhatsApp و Messenger و Instagram باللهجة المصرية، ويحجزون المواعيد ويستقبلون الطلبات، بالإضافة للإعلانات وتحليل المكالمات والمحتوى.</li>
+<li><strong>آمنة من التصميم:</strong> الوكلاء يقترحون الإجراءات، والـ backend هو الذي يقرر تنفيذها أو لا.</li>
+</ul>
+<a class="linkout" href="#platform">تفاصيل المشروع كاملة ↓</a></div>
+<div class="kpis"><div><span class="n">30</span><span class="l">وكيل ذكاء اصطناعي</span></div><div><span class="n">~40K</span><span class="l">سطر كود</span></div><div><span class="n">950+</span><span class="l">اختبار</span></div></div>
 </div>
 </div>
 
@@ -591,7 +606,7 @@ html[lang="ar"] .stat .n.txt{line-height:1.3}
 <div class="head rv"><div><span class="kicker">02 — مشاريع مختارة</span><h2>أنظمة صمّمتها وأطلقتها</h2></div></div>
 
 <!-- Featured -->
-<article class="card feature rv">
+<article class="card feature rv" id="platform">
 <div class="intro">
 <div class="chips"><span class="pill fill">JIWAR Marketing · 2026</span><span class="pill out">من منتجات Jiwar Global Systems · نفّذته ضمن عملي في الشركة</span></div>
 <h3>منصة تسويق وخدمة عملاء بالذكاء الاصطناعي</h3>

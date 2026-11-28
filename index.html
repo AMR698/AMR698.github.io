@@ -280,13 +280,14 @@ ul.b strong{color:var(--ink);font-weight:600}
 .links a.nl.active::after{width:100%}
 
 /* tabs (Jiwar work) */
-.tablist{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:14px}
-.tab{position:relative;display:flex;align-items:center;gap:12px;text-align:start;font:inherit;color:var(--body);cursor:pointer;padding:14px 16px;border-radius:18px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);overflow:hidden;transition:border-color .3s,background .3s,transform .3s var(--ease),box-shadow .3s}
+.tablist{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:10px;margin-bottom:14px}
+#platform{scroll-margin-top:90px}
+.tab{position:relative;display:flex;align-items:center;gap:10px;text-align:start;font:inherit;color:var(--body);cursor:pointer;padding:12px 12px;border-radius:18px;border:1px solid var(--line);background:color-mix(in srgb,var(--card) 70%,transparent);overflow:hidden;transition:border-color .3s,background .3s,transform .3s var(--ease),box-shadow .3s}
 .tab:hover{transform:translateY(-2px);border-color:var(--line-strong)}
-.tab .icon{width:40px;height:40px;flex:0 0 40px;border-radius:12px;background:var(--soft);color:var(--a1);box-shadow:none;margin:0}
+.tab .icon{width:34px;height:34px;flex:0 0 34px;border-radius:12px;background:var(--soft);color:var(--a1);box-shadow:none;margin:0}
 .tab .icon svg{width:20px;height:20px}
 .tab .tl{display:flex;flex-direction:column;min-width:0}
-.tab b{font-family:var(--display);font-size:16px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tab b{font-family:var(--display);font-size:14.5px;color:var(--ink);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tab small{font:500 11.5px var(--mono);color:var(--muted);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tab[aria-selected="true"]{border-color:transparent;background:linear-gradient(var(--card),var(--card)) padding-box,linear-gradient(135deg,var(--a1),var(--a2)) border-box;border:1px solid transparent;box-shadow:0 16px 34px -22px var(--a2)}
 .tab[aria-selected="true"] .icon{background:linear-gradient(135deg,var(--a1),var(--a2));color:#fff}
@@ -359,7 +360,7 @@ html:not(.js) .more-btn{display:none}
 
 /* responsive */
 @media (max-width:1000px){
-  .tablist{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tablist{grid-template-columns:repeat(3,minmax(0,1fr))}
   .grid4,.pgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .trio{grid-template-columns:1fr}
   .flow{grid-template-columns:1fr;row-gap:0}
@@ -444,7 +445,7 @@ html:not(.js) .more-btn{display:none}
 <span class="hi rv d1">Hi, I'm</span>
 <h1 class="rv d1"><span class="grad">Amr Al Qadi</span></h1>
 <p class="role rv d2">AI Engineer · <span class="hl">Multi-Agent Systems</span>, <span class="hl">Arabic Voice AI</span>, <span class="hl">RAG</span> &amp; <span class="hl">Computer Vision</span></p>
-<p class="lede rv d3">I build AI systems that are safe to put in production: multi-agent systems, Arabic voice AI, RAG and computer vision, shipped as secure, multi-tenant services. Today I build the AI layer of Jiwar Global Systems' products, 3 of them live in production.</p>
+<p class="lede rv d3">I build AI systems that are safe to put in production: multi-agent systems, Arabic voice AI, RAG and computer vision, shipped as secure, multi-tenant services. Today I build the AI layer of Jiwar Global Systems' products, 4 of them live in production.</p>
 <div class="ctas rv d4">
 <a class="btn" href="mailto:amrragab0434@gmail.com">Email me <span class="arrow-r">→</span></a>
 <a class="btn ghost" href="Amr_Al_Qadi_AI_Engineer_CV.pdf" download="Amr_Al_Qadi_AI_Engineer_CV.pdf">Download CV ↓</a>
@@ -469,7 +470,7 @@ html:not(.js) .more-btn{display:none}
 </div>
 
 <div class="stats">
-<div class="stat rv"><span class="n"><span class="count" data-to="3">3</span></span><span class="l">AI products live in production</span></div>
+<div class="stat rv"><span class="n"><span class="count" data-to="4">4</span></span><span class="l">AI products live in production</span></div>
 <div class="stat rv d1"><span class="n"><span class="count" data-to="99">99</span>%</span><span class="l">test coverage, enforced in CI</span></div>
 <div class="stat rv d2"><span class="n">0 leaks</span><span class="l">across 76 RAG security evals</span></div>
 <div class="stat rv d3"><span class="n txt gtext">3 weeks in a row</span><span class="l">1st place, 30-Day AI &amp; Analytics Sprint</span></div>
@@ -490,7 +491,7 @@ html:not(.js) .more-btn{display:none}
 <div class="job-head rv">
 <div>
 <h3>AI Engineer, Jiwar Global Systems</h3>
-<p>I own the AI layer of three products, from architecture to guardrails, evals and tests.</p>
+<p>I own the AI layer of four live products, from architecture to guardrails, evals and tests.</p>
 </div>
 <span class="meta">Apr 2026 – Present · Sheikh Zayed, Egypt</span>
 </div>
@@ -498,6 +499,7 @@ html:not(.js) .more-btn{display:none}
 <div class="tabs rv" id="jiwar-tabs">
 <div class="tablist" role="tablist" aria-label="Jiwar work">
 <button class="tab" role="tab" id="t-hub" aria-controls="p-hub" aria-selected="true" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span class="tl"><b>JIWAR HUB</b><small>Schools</small></span><i class="prog" aria-hidden="true"></i></button>
+<button class="tab" role="tab" id="t-mkt" aria-controls="p-mkt" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 9a3 3 0 0 1 0 6"/><path d="M19 6a7 7 0 0 1 0 12"/></svg></span><span class="tl"><b>JIWAR Marketing</b><small>Marketing agencies</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-com" aria-controls="p-com" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span><span class="tl"><b>JIWAR Community</b><small>Residential compounds</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-spo" aria-controls="p-spo" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg></span><span class="tl"><b>JIWAR SPORT</b><small>Gyms · safety vision</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-aut" aria-controls="p-aut" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h4a4 4 0 0 1 4 4v5"/><path d="M6 9v9h9"/></svg></span><span class="tl"><b>AI Automation</b><small>Self-hosted n8n</small></span><i class="prog" aria-hidden="true"></i></button>
@@ -513,6 +515,19 @@ html:not(.js) .more-btn{display:none}
 <li><strong>Text-to-SQL:</strong> role-based access to live school data with JWT, plus a cafeteria risk engine with allergy alerts hard-gated in code.</li>
 </ul></div>
 <div class="kpis"><div><span class="n">757</span><span class="l">tests</span></div><div><span class="n">99%</span><span class="l">coverage</span></div><div><span class="n">38</span><span class="l">tools</span></div></div>
+</div>
+</div>
+
+<div class="tabpanel" role="tabpanel" id="p-mkt" aria-labelledby="t-mkt" tabindex="0">
+<div class="panel-grid">
+<div class="panel-text"><span class="tag">Marketing agencies</span><h3>JIWAR Marketing</h3>
+<ul class="b">
+<li><strong>30-agent platform:</strong> used by a marketing agency for clients in 10+ sectors.</li>
+<li><strong>Customer agents:</strong> answer customers on WhatsApp, Messenger and Instagram in Egyptian Arabic, book appointments and take orders, plus ads, call analysis and content.</li>
+<li><strong>Safe by design:</strong> agents suggest actions and the backend decides whether to run them.</li>
+</ul>
+<a class="linkout" href="#platform">Full case study ↓</a></div>
+<div class="kpis"><div><span class="n">30</span><span class="l">AI agents</span></div><div><span class="n">~40K</span><span class="l">lines of code</span></div><div><span class="n">950+</span><span class="l">tests</span></div></div>
 </div>
 </div>
 
@@ -581,7 +596,7 @@ html:not(.js) .more-btn{display:none}
 <div class="head rv"><div><span class="kicker">02 — Selected projects</span><h2>Things I've designed and shipped</h2></div></div>
 
 <!-- Featured -->
-<article class="card feature rv">
+<article class="card feature rv" id="platform">
 <div class="intro">
 <div class="chips"><span class="pill fill">JIWAR Marketing · 2026</span><span class="pill out">Built at Jiwar Global Systems · company product</span></div>
 <h3>AI Marketing &amp; Customer-Service Platform</h3>

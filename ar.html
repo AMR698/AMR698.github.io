@@ -60,6 +60,7 @@ section{scroll-margin-top:80px}
 .btn{display:inline-flex;align-items:center;justify-content:space-between;gap:22px;height:50px;padding:0 18px;font:800 14px/1 var(--font);text-transform:uppercase;letter-spacing:.04em;background:var(--ink);color:var(--bg);border:2px solid var(--ink);white-space:nowrap}
 .btn.acc,a.btn[href^="mailto"]{background:var(--acc-deep);border-color:var(--acc-deep);color:#fff}
 .btn.ghost{background:transparent;color:var(--ink)}
+.contact a.btn[href^="mailto"],.contact a.btn[href^="tel"]{text-transform:none;letter-spacing:0;font:700 16px/1 var(--mono)}
 .btn.sm{height:40px;gap:10px;padding:0 14px;font-size:13px}
 .arrow-r{display:inline-block}
 
@@ -69,16 +70,16 @@ section{scroll-margin-top:80px}
 .pulse{position:relative;width:9px;height:9px;flex:0 0 9px;background:var(--acc);display:inline-block}
 .pulse .ring{position:absolute;inset:0;background:var(--acc)}
 .hero-grid{display:grid;grid-template-columns:minmax(0,1.45fr) minmax(0,1fr);gap:48px;padding:38px 0 42px;border-bottom:2px solid var(--rule)}
-.namecol{display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-width:0}
+.namecol{display:flex;flex-direction:column;justify-content:flex-start;gap:40px;min-width:0}
 .hi{display:block;font:700 14px var(--mono);color:var(--muted)}
 h1{margin:10px 0 0;font:900 clamp(54px,8.6vw,140px)/.86 var(--font);letter-spacing:-.05em;text-transform:uppercase}
 h1 .ln{display:block;overflow:hidden;padding:0 .04em .14em 0;margin-bottom:-.14em}
 h1 .ln > span{display:block}
 h1 .red{color:var(--acc);white-space:nowrap}
 .bot{display:flex;align-items:flex-end;gap:16px}
-.robot{width:108px;flex:0 0 108px;overflow:visible}
+.robot{width:150px;flex:0 0 150px;overflow:visible}
 .robot .ac{fill:var(--acc)}.robot .ik{fill:var(--ink)}.robot .iks{stroke:var(--ink)}.robot .bgf{fill:var(--paper)}
-.bubble{position:relative;border:2px solid var(--ink);background:var(--paper);padding:12px 16px;min-height:74px;max-width:400px;font:500 15px/1.45 var(--mono);margin-bottom:20px}
+.bubble{position:relative;border:2px solid var(--ink);background:var(--paper);padding:14px 18px;min-height:88px;max-width:460px;font:500 16.5px/1.45 var(--mono);margin-bottom:34px}
 .bubble::before{content:"";position:absolute;left:-12px;bottom:14px;width:12px;height:12px;background:var(--paper);border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:skewY(-40deg)}
 .bubble .who{display:block;font:800 11px var(--font);letter-spacing:.08em;text-transform:uppercase;color:var(--acc-deep);margin-bottom:4px}
 .bubble .cur{display:inline-block;width:8px;height:16px;background:var(--ink);vertical-align:-3px;margin-inline-start:2px}
@@ -333,8 +334,8 @@ html:not(.js) .more-btn{display:none}
   .strip{font-size:11px}
   .pgrid{grid-template-columns:1fr}
   .bot{gap:10px}
-  .robot{width:84px;flex-basis:84px}
-  .bubble{font-size:13.5px;min-height:66px}
+  .robot{width:96px;flex-basis:96px}
+  .bubble{font-size:14px;min-height:70px;margin-bottom:22px}
   .stat{padding:20px 14px}
   .card,.job-card{padding:20px}
   .ctas{max-width:none}
@@ -715,6 +716,8 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 <p class="rv d2">متاح لوظائف مهندس ذكاء اصطناعي والعقود عن بُعد. مقيم في الجيزة، مصر (GMT+2).</p>
 <div class="ctas rv d3">
 <a class="btn" href="mailto:amrragab0434@gmail.com">amrragab0434@gmail.com</a>
+<a class="btn" href="tel:+201014674047" dir="ltr">+20 101 467 4047</a>
+<a class="btn ghost" href="https://wa.me/201014674047" target="_blank" rel="noopener">WhatsApp ↗</a>
 <a class="btn ghost" href="http://www.linkedin.com/in/amr-al-qadi-a57a19284" target="_blank" rel="noopener">راسلني على LinkedIn ↗</a>
 <a class="btn ghost" href="Amr_Al_Qadi_AI_Engineer_CV.pdf" download="Amr_Al_Qadi_AI_Engineer_CV.pdf">تحميل السيرة الذاتية ↓</a>
 </div>

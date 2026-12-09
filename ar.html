@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>عمرو القاضي — مهندس ذكاء اصطناعي · أنظمة الوكلاء المتعددين، الذكاء الاصطناعي الصوتي بالعربي، RAG والرؤية الحاسوبية</title>
-<meta name="description" content="عمرو القاضي — مهندس ذكاء اصطناعي · أنظمة الوكلاء المتعددين، الذكاء الاصطناعي الصوتي بالعربي، RAG والرؤية الحاسوبية. Python و FastAPI و NestJS و PostgreSQL و Docker.">
+<title>عمرو القاضي — مهندس ذكاء اصطناعي · وكلاء ذكاء اصطناعي بالعربي، التقييم، RAG والرؤية الحاسوبية</title>
+<meta name="description" content="عمرو القاضي — مهندس ذكاء اصطناعي · وكلاء ذكاء اصطناعي بالعربي، التقييم، RAG والرؤية الحاسوبية. Python و FastAPI و Docker.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://amr698.github.io/ar.html">
 <meta property="og:locale" content="ar_AR">
-<meta property="og:title" content="عمرو القاضي — مهندس ذكاء اصطناعي · أنظمة الوكلاء المتعددين، الذكاء الاصطناعي الصوتي بالعربي، RAG والرؤية الحاسوبية">
-<meta property="og:description" content="عمرو القاضي — مهندس ذكاء اصطناعي · أنظمة الوكلاء المتعددين، الذكاء الاصطناعي الصوتي بالعربي، RAG والرؤية الحاسوبية، في بيئة التشغيل الفعلي.">
+<meta property="og:title" content="عمرو القاضي — مهندس ذكاء اصطناعي · وكلاء ذكاء اصطناعي بالعربي، التقييم، RAG والرؤية الحاسوبية">
+<meta property="og:description" content="عمرو القاضي — مهندس ذكاء اصطناعي · وكلاء ذكاء اصطناعي بالعربي، التقييم، RAG والرؤية الحاسوبية، في بيئة التشغيل الفعلي.">
 <meta property="og:image" content="https://amr698.github.io/og-image.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="عمرو القاضي — مهندس ذكاء اصطناعي · أنظمة الوكلاء المتعددين، الذكاء الاصطناعي الصوتي بالعربي، RAG والرؤية الحاسوبية">
-<meta name="twitter:description" content="عمرو القاضي — مهندس ذكاء اصطناعي · أنظمة الوكلاء المتعددين، الذكاء الاصطناعي الصوتي بالعربي، RAG والرؤية الحاسوبية، في بيئة التشغيل الفعلي.">
+<meta name="twitter:title" content="عمرو القاضي — مهندس ذكاء اصطناعي · وكلاء ذكاء اصطناعي بالعربي، التقييم، RAG والرؤية الحاسوبية">
+<meta name="twitter:description" content="عمرو القاضي — مهندس ذكاء اصطناعي · وكلاء ذكاء اصطناعي بالعربي، التقييم، RAG والرؤية الحاسوبية، في بيئة التشغيل الفعلي.">
 <meta name="twitter:image" content="https://amr698.github.io/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -295,6 +295,15 @@ html:not(.js) .more-btn{display:none}
 .card.wide .kpis > div:nth-child(3){border-inline-start:0;padding-inline-start:0}
 .ev-ergo .ev-pipe span.on{background:var(--acc);border-color:var(--acc);color:#fff}
 @media (max-width:860px){.wide-grid{grid-template-columns:1fr}}
+
+/* live marker + freelance card */
+.lv{display:inline-flex;align-items:center;gap:8px;color:var(--acc-deep)}
+.lv::before{content:"";width:8px;height:8px;flex:0 0 8px;background:var(--acc)}
+.fl-grid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px 40px;align-items:start;margin-top:6px}
+.fl-grid .kpis > div:first-child{grid-column:auto}
+.fl-grid .kpis > div:nth-child(2),.fl-grid .kpis > div:nth-child(4){border-inline-start:1px solid var(--rule);padding-inline-start:16px}
+.fl-grid .kpis > div:nth-child(3){border-inline-start:0;padding-inline-start:0}
+@media (max-width:860px){.fl-grid{grid-template-columns:1fr}}
 /* reveal: hidden only while JS + GSAP run */
 .js .rv{opacity:0}
 
@@ -401,18 +410,18 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 <div class="bot rv" id="bot">
 <svg class="robot" viewBox="0 0 120 132" aria-hidden="true"><line x1="60" y1="8" x2="60" y2="22" class="iks" stroke-width="4"/><circle id="ant" cx="60" cy="7" r="6" class="ac"/><rect x="9" y="44" width="10" height="22" class="ik"/><rect x="101" y="44" width="10" height="22" class="ik"/><rect x="18" y="22" width="84" height="66" rx="10" class="bgf iks" stroke-width="4"/><rect x="28" y="34" width="64" height="42" rx="6" class="ik"/><g id="eyes"><rect class="eye ac" x="40" y="47" width="12" height="12"/><rect class="eye ac" x="68" y="47" width="12" height="12"/></g><rect id="mouth" x="50" y="66" width="20" height="3" class="ac"/><rect x="52" y="88" width="16" height="8" class="ik"/><rect x="30" y="96" width="60" height="32" rx="6" class="bgf iks" stroke-width="4"/><circle id="core" cx="60" cy="112" r="5" class="ac"/></svg>
 <div class="bubble" aria-hidden="true"><span class="who">amr.agent</span><span id="say"></span><b class="cur"></b></div>
-<ul class="bot-lines" aria-hidden="true"><li>أهلاً، أنا الـ agent بتاع عمرو.</li><li>بشغّل 30 agent لـ JIWAR Marketing…</li><li>بجيب المعلومة الصح بالـ RAG…</li><li>Detecting: ai_engineer · 0.99</li><li>بتكلم مصري. أهلاً بيك!</li><li>4 منتجات شغالة، و0 تسريب في 76 اختبار.</li></ul>
+<ul class="bot-lines" aria-hidden="true"><li>أهلاً، أنا الـ agent بتاع عمرو.</li><li>بشغّل 30 agent لـ JIWAR Marketing…</li><li>بجيب المعلومة الصح بالـ RAG…</li><li>Detecting: ai_engineer · 0.99</li><li>بتكلم مصري. أهلاً بيك!</li><li>3 تطبيقات شغالة. بالقياس، مش بالافتراض.</li></ul>
 </div>
 </div>
 <div class="side">
 <figure class="poster-wrap rv"><span class="frame" id="frame"></span>
-<div class="poster"><img src="amr-cutout.webp" alt="صورة عمرو القاضي" width="764" height="955"><span class="cap"><b>مهندس ذكاء اصطناعي @ Jiwar Global Systems</b> · أبريل 2026 – حتى الآن</span><span class="scanl" id="scanl"></span><span class="det" id="det" aria-hidden="true"><em>ai_engineer · 0.99</em><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i></span><span class="fps" aria-hidden="true">yolov8 · live · 30 fps</span></div>
+<div class="poster"><img src="amr-cutout.webp" alt="صورة عمرو القاضي" width="764" height="955"><span class="cap"><b>مهندس ذكاء اصطناعي @ Jiwar Global Systems</b> · مايو 2026 – حتى الآن</span><span class="scanl" id="scanl"></span><span class="det" id="det" aria-hidden="true"><em>ai_engineer · 0.99</em><i class="c1"></i><i class="c2"></i><i class="c3"></i><i class="c4"></i></span><span class="fps" aria-hidden="true">yolov8 · live · 30 fps</span></div>
 </figure>
-<p class="role rv">مهندس ذكاء اصطناعي · <span class="hl">أنظمة الوكلاء المتعددين</span>، <span class="hl">الذكاء الاصطناعي الصوتي بالعربي</span>، <span class="hl">RAG</span> و<span class="hl">الرؤية الحاسوبية</span></p>
+<p class="role rv">مهندس ذكاء اصطناعي · <span class="hl">وكلاء ذكاء اصطناعي بالعربي</span>، <span class="hl">التقييم</span>، <span class="hl">RAG</span> و<span class="hl">الرؤية الحاسوبية</span></p>
 </div>
 </div>
 <div class="meta-row">
-<p class="lede rv">أبني أنظمة ذكاء اصطناعي آمنة للتشغيل الفعلي: أنظمة وكلاء متعددين، وذكاء اصطناعي صوتي بالعربي، و RAG، ورؤية حاسوبية، كخدمات آمنة متعددة العملاء (multi-tenant). حالياً أبني طبقة الذكاء الاصطناعي لمنتجات Jiwar Global Systems، منها 4 منتجات تعمل فعلياً.</p>
+<p class="lede rv">أبني وكلاء محادثة بالعربي ينفّذون إجراءات حقيقية بأمان، في Jiwar Global Systems وكعمل حر: أنظمة وكلاء متعددين، و RAG، ومعالجة الكلام، والرؤية الحاسوبية بـ Python و FastAPI. وجزء كبير من شغلي هو ما يجعلها موثوقة في التشغيل الفعلي: مجموعات التقييم، والتحقق من الصلاحيات داخل الكود، وتصعيد حالات السلامة.</p>
 <div class="rv">
 <div class="ctas"><a class="btn acc" href="mailto:amrragab0434@gmail.com">راسلني <span class="arrow-r">→</span></a><a class="btn" href="Amr_Al_Qadi_AI_Engineer_CV.pdf" download="Amr_Al_Qadi_AI_Engineer_CV.pdf">تحميل السيرة الذاتية ↓</a></div>
 <div class="social">
@@ -424,14 +433,14 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 </div>
 </div>
 <div class="stats">
-<div class="stat rv"><span class="n"><span class="count" data-to="4">4</span></span><span class="l">منتجات ذكاء اصطناعي تعمل فعلياً</span></div>
+<div class="stat rv"><span class="n"><span class="count" data-to="3">3</span></span><span class="l">تطبيقات ذكاء اصطناعي تعمل فعلياً</span></div>
 <div class="stat rv"><span class="n"><span class="count" data-to="99">99</span>%</span><span class="l">تغطية اختبارات، مفروضة في CI</span></div>
-<div class="stat rv"><span class="n">0 تسريب</span><span class="l">في 76 اختبار أمان على نظام RAG</span></div>
+<div class="stat rv"><span class="n" dir="ltr">26/30</span><span class="l">إجابة كاملة لأولياء الأمور، بعد أن كانت 0/30 قبل التقييم</span></div>
 <div class="stat rv"><span class="n txt">3 أسابيع متتالية</span><span class="l">المركز الأول، تحدي 30 يوماً في الذكاء الاصطناعي والتحليلات</span></div>
 </div>
 </div>
 <div class="marquee" aria-hidden="true"><div class="track" id="track">
-<span>Multi-Agent Systems</span><span>LLMs</span><span>RAG</span><span>GraphRAG</span><span>AI Agents</span><span>Tool Calling</span><span>LLM Evaluation</span><span>Guardrails</span><span>Text-to-SQL</span><span>Speech AI</span><span>Claude API</span><span>Gemini</span><span>OpenAI</span><span>pgvector</span><span>Neo4j</span><span>YOLOv8</span><span>OpenCV</span><span>ONNX Runtime</span><span>FastAPI</span><span>NestJS</span><span>PostgreSQL</span><span>Docker</span><span>n8n</span>
+<span>Multi-Agent Systems</span><span>LLMs</span><span>RAG</span><span>AI Agents</span><span>Tool Calling</span><span>LLM Evaluation</span><span>Guardrails</span><span>Text-to-SQL</span><span>Speech AI</span><span>Claude API</span><span>Gemini</span><span>OpenAI</span><span>pgvector</span><span>Whisper</span><span>YOLOv8</span><span>OpenCV</span><span>MediaPipe</span><span>ONNX Runtime</span><span>FastAPI</span><span>Docker</span><span>n8n</span>
 </div></div>
 </section>
 
@@ -444,43 +453,45 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 <div class="job-head rv">
 <div>
 <h3>مهندس ذكاء اصطناعي، Jiwar Global Systems</h3>
-<p>مسؤول عن طبقة الذكاء الاصطناعي في أربعة منتجات تعمل فعلياً، من التصميم المعماري إلى الحمايات والتقييمات والاختبارات.</p>
+<p>مسؤول عن طبقة الذكاء الاصطناعي في منتجات جوار، من التصميم المعماري إلى الحمايات والتقييمات والاختبارات. ثلاثة تطبيقات منها تعمل فعلياً.</p>
 </div>
-<span class="meta">أبريل 2026 – حتى الآن · الشيخ زايد، مصر</span>
+<span class="meta">مايو 2026 – حتى الآن · الشيخ زايد، مصر</span>
 </div>
 
 <div class="tabs rv" id="jiwar-tabs">
 <div class="tablist" role="tablist" aria-label="أعمال جوار">
-<button class="tab" role="tab" id="t-hub" aria-controls="p-hub" aria-selected="true" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span class="tl"><b>JIWAR HUB</b><small>المدارس</small></span><i class="prog" aria-hidden="true"></i></button>
-<button class="tab" role="tab" id="t-mkt" aria-controls="p-mkt" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 9a3 3 0 0 1 0 6"/><path d="M19 6a7 7 0 0 1 0 12"/></svg></span><span class="tl"><b>JIWAR Marketing</b><small>وكالات التسويق</small></span><i class="prog" aria-hidden="true"></i></button>
+<button class="tab" role="tab" id="t-mkt" aria-controls="p-mkt" aria-selected="true" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v2a1 1 0 0 0 1 1h3l5 4V6L7 10H4a1 1 0 0 0-1 1z"/><path d="M16 9a3 3 0 0 1 0 6"/><path d="M19 6a7 7 0 0 1 0 12"/></svg></span><span class="tl"><b>JIWAR Marketing</b><small>يعمل فعلياً · 3 عملاء</small></span><i class="prog" aria-hidden="true"></i></button>
+<button class="tab" role="tab" id="t-hub" aria-controls="p-hub" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10 12 5 2 10l10 5 10-5z"/><path d="M6 12v5c3 2 9 2 12 0v-5"/></svg></span><span class="tl"><b>JIWAR HUB</b><small>المدارس · يعمل فعلياً</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-com" aria-controls="p-com" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V8l7-5 7 5v13"/><path d="M9 21v-6h6v6"/></svg></span><span class="tl"><b>JIWAR Community</b><small>الكمبوندات السكنية</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-spo" aria-controls="p-spo" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><circle cx="12" cy="11" r="3"/></svg></span><span class="tl"><b>JIWAR SPORT</b><small>الجيمات · رؤية للسلامة</small></span><i class="prog" aria-hidden="true"></i></button>
 <button class="tab" role="tab" id="t-aut" aria-controls="p-aut" aria-selected="false" type="button"><span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="18" r="3"/><path d="M9 6h4a4 4 0 0 1 4 4v5"/><path d="M6 9v9h9"/></svg></span><span class="tl"><b>أتمتة بالذكاء الاصطناعي</b><small>n8n مستضاف ذاتياً</small></span><i class="prog" aria-hidden="true"></i></button>
 </div>
 
 <div class="panels card">
-<div class="tabpanel" role="tabpanel" id="p-hub" aria-labelledby="t-hub" tabindex="0">
-<div class="panel-grid">
-<div class="panel-text"><span class="tag">المدارس</span><h3>JIWAR HUB</h3>
-<ul class="b">
-<li><strong>ذكاء اصطناعي للطلاب:</strong> 8 مزايا تعليمية، منها تصحيح الكتابة اليدوية وتقييم النطق بـ 4 لغات ومُدقق لتلاوة القرآن، عبر 4 مزودين لنماذج اللغة.</li>
-<li><strong>مساعد صوتي لأولياء الأمور:</strong> باللهجة المصرية، و38 أداة Claude معتمدة. المعرّفات تأتي من الـ token، وليس من النموذج أبداً.</li>
-<li><strong>Text-to-SQL:</strong> وصول حسب الصلاحيات لبيانات المدرسة الحية عبر JWT، مع محرك مخاطر للكافيتريا تُفرض فيه تنبيهات الحساسية داخل الكود.</li>
-</ul></div>
-<div class="kpis"><div><span class="n">757</span><span class="l">اختبار آلي</span></div><div><span class="n">99%</span><span class="l">تغطية الاختبارات</span></div><div><span class="n">38</span><span class="l">أداة AI لأولياء الأمور</span></div></div>
-</div>
-</div>
-
 <div class="tabpanel" role="tabpanel" id="p-mkt" aria-labelledby="t-mkt" tabindex="0">
 <div class="panel-grid">
-<div class="panel-text"><span class="tag">وكالات التسويق</span><h3>JIWAR Marketing</h3>
+<div class="panel-text"><span class="tag lv">يعمل فعلياً · 3 عملاء</span><h3>JIWAR Marketing</h3>
 <ul class="b">
-<li><strong>منصة من 30 وكيلاً:</strong> تستخدمها وكالة تسويق لعملاء في أكثر من 10 قطاعات.</li>
-<li><strong>وكلاء خدمة العملاء:</strong> يردّون على العملاء في WhatsApp و Messenger و Instagram باللهجة المصرية، ويحجزون المواعيد ويستقبلون الطلبات، بالإضافة للإعلانات وتحليل المكالمات والمحتوى.</li>
+<li><strong>منصة من 30 وكيلاً:</strong> تردّ على العملاء في WhatsApp و Messenger و Instagram باللهجة المصرية، وتحجز المواعيد وتستقبل الطلبات، بالإضافة للإعلانات وتحليل المكالمات والمحتوى.</li>
+<li><strong>تقييم من 61 حالة:</strong> كل حالة تُشغَّل مرتين وتُراجَع يدوياً. أصلحت فحص الاستناد للمصادر الذي كان يترك عملاء بلا رد (من 3 إلى 0)، وخفّضت الردود الدفاعية على شكاوى سلامة الأطفال من حوالي النصف إلى 0 من 32.</li>
+<li><strong>تصعيد حالات السلامة العاجلة:</strong> تنبيه فوري للموظفين، وتصعيد بعد 5 دقائق، وتأكيد استلام، ويُفعَّل لكل عميل على حدة.</li>
 <li><strong>آمنة من التصميم:</strong> الوكلاء يقترحون الإجراءات، والـ backend هو الذي يقرر تنفيذها أو لا.</li>
 </ul>
 <a class="linkout" href="#platform">تفاصيل المشروع كاملة ↓</a></div>
-<div class="kpis"><div><span class="n">30</span><span class="l">وكيل ذكاء اصطناعي</span></div><div><span class="n">~40K</span><span class="l">سطر كود</span></div><div><span class="n">950+</span><span class="l">اختبار آلي</span></div></div>
+<div class="kpis"><div><span class="n" dir="ltr">0/32</span><span class="l">رد دفاعي على شكاوى سلامة الأطفال، بعد أن كانت حوالي النصف</span></div><div><span class="n">30</span><span class="l">وكيل ذكاء اصطناعي</span></div><div><span class="n">950+</span><span class="l">اختبار آلي</span></div></div>
+</div>
+</div>
+
+<div class="tabpanel" role="tabpanel" id="p-hub" aria-labelledby="t-hub" tabindex="0">
+<div class="panel-grid">
+<div class="panel-text"><span class="tag lv">المدارس · تطبيقا ولي الأمر والطالب يعملان فعلياً</span><h3>JIWAR HUB</h3>
+<ul class="b">
+<li><strong>مساعد أولياء الأمور:</strong> باللهجة المصرية، 44 مهمة عبر 38 أداة معتمدة. الهوية تأتي من الـ token وليس من النموذج أبداً، وكل تغيير يحتاج تأكيد ولي الأمر.</li>
+<li><strong>إصلاح قائم على التقييم:</strong> تقييم من 30 سؤالاً كشف أن الأسئلة المركّبة كانت تُسقط استدعاءات الأدوات بصمت. استدعاء الأدوات بالتوازي مع حالة لكل جزء رفع الإجابات الكاملة من 0/30 إلى 26/30، وخفّض ردود "مش موجود" الخاطئة من 24 إلى 0.</li>
+<li><strong>تطبيق الطالب:</strong> ملاحظات على تلاوة القرآن، وتقييم النطق بالإنجليزي والألماني، وكشف الأخطاء المتكررة والشائعة، على نماذج محلية بدون تكلفة API.</li>
+<li><strong>حدود معروفة ومُعالَجة:</strong> قصرت ملاحظات القرآن على الكلمات المنسية بعد أن وجد المعلمون حوالي خطأ واحد من كل 3 تنبيهات، وأوقفت تقييم النطق بالعربي والفرنسي بسبب ارتفاع نسبة الخطأ.</li>
+</ul></div>
+<div class="kpis"><div><span class="n" dir="ltr">26/30</span><span class="l">إجابة كاملة لأولياء الأمور، بعد أن كانت 0/30</span></div><div><span class="n">757</span><span class="l">اختبار آلي</span></div><div><span class="n">99%</span><span class="l">تغطية الاختبارات</span></div></div>
 </div>
 </div>
 
@@ -527,20 +538,20 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 <div class="intro">
 <div class="chips"><span class="pill fill">JIWAR Marketing · 2026</span><span class="pill out">من منتجات Jiwar Global Systems · نفّذته ضمن عملي في الشركة</span></div>
 <h3>منصة تسويق وخدمة عملاء بالذكاء الاصطناعي</h3>
-<p>منصة وكلاء متعددين تشغّلها وكالة تسويق لصالح شركات في أكثر من 10 قطاعات، من المدارس والعيادات إلى المطاعم والعقارات. الذكاء الاصطناعي يقترح الإجراءات فقط، وكل إجراء معه سبب ومصدر. والـ backend يتحقق من كل اقتراح، ثم ينفّذه أو يرفضه.</p>
+<p>منصة وكلاء متعددين تعمل فعلياً لدى 3 عملاء. الذكاء الاصطناعي يقترح الإجراءات فقط، وكل إجراء معه سبب ومصدر. والـ backend يتحقق من كل اقتراح، ثم ينفّذه أو يرفضه.</p>
 </div>
 
 <figure class="arch" style="margin:0">
 <figcaption class="cap">المعمارية</figcaption>
 <div class="flow">
-<div class="node"><span><b>القنوات</b><br>WhatsApp · Messenger · Instagram · Meta Ads<br>لوحة تحكم React</span></div>
+<div class="node"><span><b>القنوات</b><br>WhatsApp · Messenger · Instagram · Meta Ads<br>لوحة تحكم صاحب النشاط</span></div>
 <div class="link"><span>رسالة</span><span class="line"></span></div>
 <div class="node core"><span><b>خدمة الذكاء الاصطناعي</b><br>FastAPI · 30 وكيلاً<br>تقترح الإجراءات</span></div>
 <div class="link hot"><span>اقتراح</span><span class="line"></span></div>
-<div class="node"><span><b>Backend</b><br>NestJS يتحقق،<br>ثم ينفّذ أو يرفض</span></div>
+<div class="node"><span><b>Backend</b><br>يتحقق،<br>ثم ينفّذ أو يرفض</span></div>
 <div class="link"><span>كتابة</span><span class="line"></span></div>
-<div class="node"><span><b>PostgreSQL</b><br>57 نموذج بيانات · Prisma<br>متعدد العملاء</span></div>
-<div class="node dash guard"><span><b>حمايات</b> · eval set · kill switch · audit log · حدود الإرسال</span></div>
+<div class="node"><span><b>قاعدة البيانات</b><br>57 نموذج بيانات<br>متعدد العملاء</span></div>
+<div class="node dash guard"><span><b>حمايات</b> · تقييم من 61 حالة · تصعيد السلامة · kill switch · audit log · حدود الإرسال</span></div>
 <div class="node dash tenant"><span>عزل العملاء<br>8 state machines</span></div>
 </div>
 </figure>
@@ -555,15 +566,46 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 <div class="more" id="more-platform"><div class="more-inner">
 <div class="trio">
 <div><h4>الوكلاء</h4><p>وكلاء خدمة عملاء على WhatsApp و Messenger و Instagram يردّون باللهجة المصرية ويحجزون المواعيد ويستقبلون الطلبات؛ ومساعد لصاحب النشاط يتابع العملاء المحتملين والمكالمات والميزانية؛ ووكيل إعلانات يجهّز حملات Meta لموافقة الفريق؛ وتفريغ المكالمات وتقييمها؛ ووكيل محتوى للمنشورات والصور وفيديوهات Veo.</p></div>
-<div><h4>الموثوقية</h4><p>حمايات داخل الكود تمنع الأرقام بدون مصدر وتسريب الـ prompts والردود غير اللائقة، حتى تحت هجمات prompt injection. الـ prompts لها إصدارات وتُقيَّم على eval set. الإجابات تأتي فقط من ملفات النشاط نفسه، وأي سؤال لا تغطيه يتحوّل لموظف بشري بدلاً من اختلاق إجابة.</p></div>
+<div><h4>الموثوقية</h4><p>حمايات داخل الكود تمنع الأرقام بدون مصدر وتسريب الـ prompts والردود غير اللائقة، حتى تحت هجمات prompt injection. الـ prompts لها إصدارات وتُقيَّم على 61 حالة، كل حالة تُشغَّل مرتين وتُراجَع يدوياً. وحالات السلامة العاجلة تنبّه الموظفين فوراً وتتصعّد بعد 5 دقائق. الإجابات تأتي فقط من ملفات النشاط نفسه، وأي سؤال لا تغطيه يتحوّل لموظف بشري بدلاً من اختلاق إجابة.</p></div>
 <div><h4>الأثر على العمل</h4><p>تكامل مع Meta Ads و WhatsApp مع ربط كل حملة بالتسجيلات الناتجة عنها، وحساب تكلفة كل استدعاء للنموذج.</p></div>
 </div>
 
 <div class="chips">
-<span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Gemini</span><span class="chip">Veo</span><span class="chip">OpenAI TTS</span><span class="chip">NestJS</span><span class="chip">Prisma</span><span class="chip">PostgreSQL</span><span class="chip">React</span><span class="chip">TypeScript</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span>
+<span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Gemini</span><span class="chip">Veo</span><span class="chip">OpenAI TTS</span><span class="chip">Docker</span><span class="chip">GitHub Actions</span>
 </div>
 </div></div>
 <button class="more-btn" type="button" aria-expanded="false" aria-controls="more-platform"><span class="lbl-more">اقرأ المزيد: الوكلاء والموثوقية والتقنيات</span><span class="lbl-less">عرض أقل</span><span class="chev" aria-hidden="true">↓</span></button>
+</article>
+</div>
+
+<div class="job">
+<article class="card job-card rv">
+<div class="job-head">
+<div>
+<span class="tag lv">عمل حر · يعمل فعلياً</span>
+<h3 style="margin-top:8px">مهندس ذكاء اصطناعي (عمل حر)، شركة لجمع التبرعات</h3>
+</div>
+<span class="meta">نوفمبر – ديسمبر 2026 · السعودية</span>
+</div>
+<div class="fl-grid">
+<div class="panel-text">
+<h4>نظام مراجعة الخطابات بالذكاء الاصطناعي</h4>
+<p>بنيته وسلّمته لشركة فيها أكثر من 70 موظفاً: agent يعمل كل ليلة يصنّف خطابات جمع التبرعات (Word و PDF)، ويستخرج البيانات الأساسية (الجمعية، المتبرع، المبلغ، IBAN)، ويكشف أخطاء البيانات واللغة، ويقيّم الموظفين، بالإضافة لـ chatbot بالعربي والإنجليزي للمديرين حسب صلاحيات كل دور.</p>
+<ul class="b">
+<li><strong>التقييم:</strong> مبني يدوياً من حوالي 540 ملفاً من ملفات العميل، مع تقسيم متحقَّق من عدم التسريب.</li>
+<li><strong>اكتشاف مبكر:</strong> التقييم لم يكن يختبر كود التشغيل الفعلي، فأصلحت التقييم أولاً.</li>
+</ul>
+</div>
+<div>
+<div class="kpis">
+<div><span class="n">100%</span><span class="l">نوع المستند والبيانات الأساسية وأخطاء البيانات في الدفعة النهائية غير المرئية</span></div>
+<div><span class="n">93%</span><span class="l">من الأخطاء اللغوية تم اكتشافها</span></div>
+<div><span class="n">~540</span><span class="l">ملفاً مصنّفاً يدوياً</span></div>
+<div><span class="n">70+</span><span class="l">موظفاً في الشركة العميلة</span></div>
+</div>
+<span class="meta" style="display:block;margin-top:12px">اسم العميل سريّ.</span>
+</div>
+</div>
 </article>
 </div>
 
@@ -655,14 +697,15 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 </article>
 
 <article class="card rv">
-<span class="tag hot">قيد التطوير</span>
-<h3>Legal GraphRAG — القانون المصري</h3>
-<p>يجيب عن الأسئلة القانونية المعقدة عبر عدة قوانين مصرية بالتنقل بين البحث المتجهي و Neo4j graph traversal.</p>
+<span class="tag hot">المنهجية</span>
+<h3>طريقتي في التقييم</h3>
+<p>لا أثق أن شيئاً يعمل قبل أن أقيسه، في الاتجاهين.</p>
 <ul class="b">
-<li>تقسيم على مستوى المادة مع embeddings غنية بالسياق.</li>
-<li>روابط الإحالة الصريحة منفصلة عن العلاقات التي يستنتجها النموذج.</li>
+<li>مجموعات تقييم من حالات حقيقية، كل حالة تُشغَّل مرتين وتُراجَع يدوياً.</li>
+<li>القياس في الاتجاهين: ما يكتشفه النظام، وما ينبّه عليه خطأً.</li>
+<li>أي إصلاح مبني على حالة اختبار يحوّلها لبيانات تطوير، لتبقى مجموعة الاختبار غير مرئية.</li>
+<li>التقييم يشغّل نفس الكود الذي يعمل في التشغيل الفعلي.</li>
 </ul>
-<div class="chips end"><span class="chip">GraphRAG</span><span class="chip">Neo4j</span><span class="chip">Embeddings</span></div>
 </article>
 
 <article class="card rv d1">
@@ -687,7 +730,7 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 <h2 class="rv d1">المنطق الحتمي أولاً. نماذج اللغة حيث تضيف قيمة حقيقية. والأمان مفروض داخل الكود.</h2>
 <div class="pgrid">
 <div class="pcard rv"><span class="no">/01</span><h3>الثقة تأتي من الكود</h3><p>الهوية من الـ token، وليس من النموذج أبداً. والعمليات الحساسة تحتاج تأكيداً بشرياً.</p></div>
-<div class="pcard rv d1"><span class="no">/02</span><h3>قياس لا افتراض</h3><p>الـ eval sets والـ prompts ذات الإصدارات والاختبارات في CI هي التي تقرر ما يُطلق.</p></div>
+<div class="pcard rv d1"><span class="no">/02</span><h3>قياس لا افتراض</h3><p>مجموعات تقييم من حالات حقيقية، تقيس الاتجاهين: ما يُكتشف وما يُنبَّه عليه خطأً. وهي التي تقرر ما يُطلق.</p></div>
 <div class="pcard rv d2"><span class="no">/03</span><h3>مستقل عن المزوّد</h3><p>Claude و Gemini و OpenAI و Azure خلف طبقة واحدة، مع حساب تكلفة كل استدعاء.</p></div>
 <div class="pcard rv d3"><span class="no">/04</span><h3>الخصوصية من التصميم</h3><p>عزل العملاء، وأمان على مستوى الصفوف، ومعالجة محلية حيث يجب أن تبقى البيانات.</p></div>
 </div>
@@ -700,19 +743,16 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 <div class="head rv"><i class="hr"></i><span class="kicker">04 — المهارات</span><h2>التقنيات التي أعمل بها</h2></div>
 <div class="skills">
 <div class="srow rv"><h3>الذكاء الاصطناعي التوليدي</h3><div class="chips">
-<span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">GraphRAG</span><span class="chip">Multi-Agent Systems</span><span class="chip">AI Agents</span><span class="chip">Tool Calling</span><span class="chip">LLM Evaluation</span><span class="chip">Guardrails</span><span class="chip">Text-to-SQL</span><span class="chip">Prompt Engineering</span><span class="chip">Prompt Caching</span><span class="chip">Multimodal AI</span><span class="chip">Speech AI (Azure Speech, Whisper)</span><span class="chip">LangChain</span><span class="chip">Claude API</span><span class="chip">Gemini</span><span class="chip">OpenAI</span><span class="chip">ChromaDB</span><span class="chip">pgvector</span><span class="chip">Neo4j</span>
+<span class="chip">LLMs</span><span class="chip">RAG</span><span class="chip">Multi-Agent Systems</span><span class="chip">AI Agents</span><span class="chip">Tool Calling</span><span class="chip">LLM Evaluation</span><span class="chip">Guardrails</span><span class="chip">Text-to-SQL</span><span class="chip">Prompt Engineering</span><span class="chip">Prompt Caching</span><span class="chip">Multimodal AI</span><span class="chip">Speech AI (Azure Speech, Whisper)</span><span class="chip">LangChain</span><span class="chip">Claude API</span><span class="chip">Gemini</span><span class="chip">OpenAI</span><span class="chip">ChromaDB</span><span class="chip">pgvector</span>
 </div></div>
 <div class="srow rv"><h3>تعلّم الآلة والتعلّم العميق</h3><div class="chips">
-<span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">scikit-learn</span><span class="chip">YOLOv8</span><span class="chip">OpenCV</span><span class="chip">ONNX Runtime</span><span class="chip">PaddleOCR</span><span class="chip">CNN</span><span class="chip">ResNet</span><span class="chip">EfficientNet</span><span class="chip">U-Net</span><span class="chip">XGBoost</span><span class="chip">Object Detection</span><span class="chip">Segmentation</span>
+<span class="chip">TensorFlow</span><span class="chip">Keras</span><span class="chip">scikit-learn</span><span class="chip">YOLOv8</span><span class="chip">OpenCV</span><span class="chip">MediaPipe</span><span class="chip">ONNX Runtime</span><span class="chip">PaddleOCR</span><span class="chip">CNN</span><span class="chip">ResNet</span><span class="chip">EfficientNet</span><span class="chip">U-Net</span><span class="chip">XGBoost</span><span class="chip">Object Detection</span><span class="chip">Segmentation</span>
 </div></div>
 <div class="srow rv"><h3>الهندسة والأتمتة</h3><div class="chips">
-<span class="chip">Python</span><span class="chip">TypeScript</span><span class="chip">FastAPI</span><span class="chip">NestJS</span><span class="chip">Flask</span><span class="chip">Pydantic</span><span class="chip">PostgreSQL</span><span class="chip">Prisma</span><span class="chip">Redis</span><span class="chip">React</span><span class="chip">REST APIs</span><span class="chip">JWT</span><span class="chip">Docker</span><span class="chip">GitHub Actions (CI/CD)</span><span class="chip">pytest</span><span class="chip">Git</span><span class="chip">Streamlit</span><span class="chip">Hugging Face</span><span class="chip">n8n</span><span class="chip">WhatsApp Cloud API</span>
-</div></div>
-<div class="srow rv"><h3>التطوير بمساعدة الذكاء الاصطناعي</h3><div class="chips">
-<span class="chip">Claude Code</span><span class="chip">Custom agents, skills &amp; hooks</span><span class="chip">Spec-driven development</span><span class="chip">AI-assisted code review</span><span class="chip">Test generation</span>
+<span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">Flask</span><span class="chip">Pydantic</span><span class="chip">Redis</span><span class="chip">Kafka</span><span class="chip">REST APIs</span><span class="chip">JWT</span><span class="chip">Docker</span><span class="chip">GitHub Actions (CI/CD)</span><span class="chip">pytest</span><span class="chip">Git</span><span class="chip">Streamlit</span><span class="chip">Hugging Face</span><span class="chip">n8n</span><span class="chip">WhatsApp Cloud API</span>
 </div></div>
 <div class="srow rv"><h3>البيانات</h3><div class="chips">
-<span class="chip">SQL</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Feature Engineering</span><span class="chip">EDA</span><span class="chip">Power BI</span><span class="chip">Excel</span>
+<span class="chip">SQL</span><span class="chip">Pandas</span><span class="chip">NumPy</span><span class="chip">Feature Engineering</span><span class="chip">EDA</span><span class="chip">MILP (PuLP)</span><span class="chip">Power BI</span><span class="chip">Excel</span>
 </div></div>
 </div>
 </div>
@@ -737,7 +777,7 @@ html[lang="ar"] .links a.lang{font-family:Archivo,sans-serif;font-weight:800}
 <article class="card rv d2">
 <h4>الشهادات</h4>
 <div>
-<div class="row-item"><span>دورة الذكاء الاصطناعي المتقدمة — Instant Software Solutions</span><span>نوفمبر 2025 – حتى الآن</span></div>
+<div class="row-item"><span>دورة الذكاء الاصطناعي المتقدمة — Instant Software Solutions</span><span>اكتملت 2026</span></div>
 <div class="row-item"><span>دبلومة AI و MLOps — Instant Software Solutions (170 ساعة)</span><span>سبتمبر 2024 – يوليو 2025</span></div>
 <div class="row-item"><span>تحديات أساسيات AI و ML (40 ساعة)</span><span>يوليو – أغسطس 2025</span></div>
 </div>
